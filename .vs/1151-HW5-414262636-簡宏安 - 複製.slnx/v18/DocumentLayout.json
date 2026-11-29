@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\1151-HW5-414262636-\u7C21\u5B8F\u5B89 - \u8907\u88FD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\1151-hw5-414262636-\u7C21\u5B8F\u5B89 - \u8907\u88FD\\assets\\start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "START.cs",
+              "DocumentMoniker": "C:\\Users\\User\\1151-HW5-414262636-\u7C21\u5B8F\u5B89 - \u8907\u88FD\\Assets\\START.cs",
+              "RelativeDocumentMoniker": "Assets\\START.cs",
+              "ToolTip": "C:\\Users\\User\\1151-HW5-414262636-\u7C21\u5B8F\u5B89 - \u8907\u88FD\\Assets\\START.cs",
+              "RelativeToolTip": "Assets\\START.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T05:25:06.29Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
