@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77defef67f9014203b0b828e3bbc1f7b, type: 3}
+  m_Name: BerserkerData
+  m_EditorClassIdentifier: Assembly-CSharp::BallData
+  ballName: BerserkerBall
+  maxHP: 100
+  baseSpeed: 10
+  baseDamage: 5
+  ballPrefab: {fileID: 5989501097577707034, guid: 4592ec7daaa014c71b877c0d6605640a, type: 3}
