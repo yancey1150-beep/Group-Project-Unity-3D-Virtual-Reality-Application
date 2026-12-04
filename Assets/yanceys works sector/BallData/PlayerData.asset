@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: PlayerData
   m_EditorClassIdentifier: Assembly-CSharp::BallData
   ballName: Player
-  maxHP: 100
+  maxHP: 1000
   baseSpeed: 10
   baseDamage: 5
   ballPrefab: {fileID: 6087194577306390122, guid: 02b5af0853c554952bf9604054e3217e, type: 3}
